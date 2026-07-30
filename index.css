@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #E9ECF0;
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+.mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace; }
+input, select, button { font-family: inherit; }
+input:focus-visible, select:focus-visible, button:focus-visible {
+  outline: 2px solid #0E1F2E; outline-offset: 2px;
+}
+.k-btn:hover { filter: brightness(0.95); }
+.rij:hover { background: #F5F7F9; }
+.seg { transition: opacity .18s ease; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
